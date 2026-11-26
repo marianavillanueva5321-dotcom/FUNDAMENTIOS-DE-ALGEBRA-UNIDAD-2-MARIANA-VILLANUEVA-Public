@@ -252,3 +252,150 @@ c = 5 \qquad b = -1 \qquad a = -6
 
 ```math
 \left[\begin{array}{ccc|c} 0 & -3 & -2 & -26 \\ 1 & 0 & 2 & 1 \\ 2 & -3 & 2 & 3 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 1 & 0 & 2 & 1 \\ 0 & -3 & -2 & -26 \\ 2 & -3 & 2 & 3 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 1 & 0 & 2 & 1 \\ 0 & -3 & -2 & -26 \\ 0 & -3 & -2 & 1 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 1 & 0 & 2 & 1 \\ 0 & -3 & -2 & -26 \\ 0 & 0 & 0 & -27 \end{array}\right]
+```
+
+```math
+0 = -27
+```
+
+**No tiene solución**
+
+### 48)
+
+```math
+\left[\begin{array}{ccc|c} 3 & 0 & -1 & 8 \\ -2 & 1 & 0 & -5 \\ -3 & -3 & 5 & -1 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 3 & 0 & -1 & 8 \\ 0 & 3 & -2 & 1 \\ -3 & -3 & 5 & -1 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 3 & 0 & -1 & 8 \\ 0 & 3 & -2 & 1 \\ 0 & -3 & 4 & 7 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 3 & 0 & -1 & 8 \\ 0 & 3 & -2 & 1 \\ 0 & 0 & 2 & 8 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 3 & 0 & -1 & 8 \\ 0 & 3 & -2 & 1 \\ 0 & 0 & 1 & 4 \end{array}\right]
+```
+
+```math
+t = 4 \qquad s = 3 \qquad r = 4
+```
+
+**(r, s, t) = (4, 3, 4)**
+
+### 49)
+
+```math
+\left[\begin{array}{ccc|c} 0 & -6 & 3 & 15 \\ -3 & -6 & 0 & -6 \\ 1 & -6 & 4 & 22 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 0 & -6 & 3 & 15 \\ 1 & 2 & 0 & 2 \\ 1 & -6 & 4 & 22 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 0 & -6 & 3 & 15 \\ 1 & 2 & 0 & 2 \\ 0 & -8 & 4 & 20 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 0 & -2 & 1 & 5 \\ 1 & 2 & 0 & 2 \\ 0 & -2 & 1 & 5 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 0 & 0 & 0 & 0 \\ 1 & 2 & 0 & 2 \\ 0 & -2 & 1 & 5 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 1 & 2 & 0 & 2 \\ 0 & -2 & 1 & 5 \\ 0 & 0 & 0 & 0 \end{array}\right]
+```
+
+**(x, y, z) = (2 - 2t, t, 5 + 2t), t ∈ ℝ**
+
+### 50)
+
+```math
+\left[\begin{array}{ccc|c} 0 & -3 & 0 & 3 \\ 2 & -2 & -6 & -6 \\ 5 & 1 & 4 & -21 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 0 & 1 & 0 & -1 \\ 2 & -2 & -6 & -6 \\ 5 & 1 & 4 & -21 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 0 & 1 & 0 & -1 \\ 1 & 0 & -3 & -4 \\ 5 & 1 & 4 & -21 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 0 & 1 & 0 & -1 \\ 1 & 0 & -3 & -4 \\ 0 & 0 & 19 & 0 \end{array}\right]
+```
+
+```math
+t = 0 \qquad s = -1 \qquad r = -4
+```
+
+**(r, s, t) = (-4, -1, 0)**
+
+### 51)
+
+```math
+\left[\begin{array}{ccc|c} -5 & 0 & 1 & -16 \\ -2 & 2 & 1 & -7 \\ 5 & 2 & 4 & 11 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} -5 & 0 & 1 & -16 \\ 3 & 2 & 0 & 9 \\ 5 & 2 & 4 & 11 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} -5 & 0 & 1 & -16 \\ 3 & 2 & 0 & 9 \\ 0 & 2 & 5 & -5 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} -5 & 0 & 1 & -16 \\ 3 & 0 & -5 & 14 \\ 0 & 2 & 5 & -5 \end{array}\right]
+```
+
+```math
+r = 3 \qquad s = 0 \qquad t = -1
+```
+
+**(r, s, t) = (3, 0, -1)**
+
+### 52)
+
+```math
+\left[\begin{array}{ccc|c} 1 & 1 & -5 & 11 \\ -1 & -2 & -3 & 7 \\ 6 & -5 & 0 & 28 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 1 & 1 & -5 & 11 \\ 0 & -1 & -8 & 18 \\ 6 & -5 & 0 & 28 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 1 & 1 & -5 & 11 \\ 0 & -1 & -8 & 18 \\ 0 & -11 & 30 & -38 \end{array}\right]
+```
+
+```math
+\left[\begin{array}{ccc|c} 1 & 1 & -5 & 11 \\ 0 & -1 & -8 & 18 \\ 0 & 0 & 118 & -236 \end{array}\right]
+```
+
+```math
+z = -2 \qquad y = -2 \qquad x = 3
+```
+
+**(x, y, z) = (3, -2, -2)**
