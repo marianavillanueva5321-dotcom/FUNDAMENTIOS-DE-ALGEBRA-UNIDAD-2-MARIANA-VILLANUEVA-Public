@@ -193,3 +193,161 @@ a = \frac{0}{108} = 0 \qquad b = \frac{-432}{108} = -4 \qquad c = \frac{-216}{10
 ```
 
 **(a, b, c) = (0, -4, -2)**
+
+## 61)
+
+```math
+\begin{bmatrix} 0 & 0 \\ 5 & -5 \end{bmatrix} X - \begin{bmatrix} 6 \\ 2 \end{bmatrix} = \begin{bmatrix} -6 \\ 8 \end{bmatrix}
+```
+
+```math
+\begin{bmatrix} 0 & 0 \\ 5 & -5 \end{bmatrix} X = \begin{bmatrix} 0 \\ 10 \end{bmatrix}
+```
+
+```math
+\det(A) = (0)(-5) - (0)(5) = 0
+```
+
+```math
+\begin{cases} 0x + 0y = 0 \\ 5x - 5y = 10 \end{cases} \Rightarrow x - y = 2
+```
+
+```math
+X = \begin{bmatrix} t + 2 \\ t \end{bmatrix}, \quad t \in \mathbb{R}
+```
+
+No tiene resultado.
+
+## 62)
+
+```math
+\begin{bmatrix} 10 & 5 \\ 2 & 0 \end{bmatrix} Z = \begin{bmatrix} 29 & 16 \\ 14 & -7 \end{bmatrix} - \begin{bmatrix} -1 & 1 \\ -2 & -7 \end{bmatrix} = \begin{bmatrix} 30 & 15 \\ 16 & 0 \end{bmatrix}
+```
+
+
+
+```math
+A^{-1} = \frac{1}{-10} \begin{bmatrix} 0 & -5 \\ -2 & 10 \end{bmatrix} = \begin{bmatrix} 0 & 0.5 \\ 0.2 & -1 \end{bmatrix}
+```
+
+```math
+Z = \begin{bmatrix} 0 & 0.5 \\ 0.2 & -1 \end{bmatrix} \begin{bmatrix} 30 & 15 \\ 16 & 0 \end{bmatrix} = \begin{bmatrix} 8 & 0 \\ -10 & 3 \end{bmatrix}
+```
+
+**Comprobación:** 10(8) + 5(-10) = 30 ✓ ; 2(8) = 16 
+
+## 63)
+
+```math
+\begin{bmatrix} 6 \\ 0 \end{bmatrix} = \begin{bmatrix} -3 & -2 \\ 7 & 8 \end{bmatrix} C + \begin{bmatrix} 5 \\ -11 \end{bmatrix}
+```
+
+```math
+\begin{bmatrix} -3 & -2 \\ 7 & 8 \end{bmatrix} C = \begin{bmatrix} 1 \\ 11 \end{bmatrix}
+```
+
+```math
+\det(A) = (-3)(8) - (-2)(7) = -10
+```
+
+```math
+A^{-1} = \frac{1}{-10} \begin{bmatrix} 8 & 2 \\ -7 & -3 \end{bmatrix}
+```
+
+```math
+C = \frac{1}{-10} \begin{bmatrix} 8 & 2 \\ -7 & -3 \end{bmatrix} \begin{bmatrix} 1 \\ 11 \end{bmatrix} = \frac{1}{-10} \begin{bmatrix} 30 \\ -40 \end{bmatrix} = \begin{bmatrix} -3 \\ 4 \end{bmatrix}
+```
+**Comprobación:** -3(-3) - 2(4) = 1 ✓ ; 7(-3) + 8(4) = 11
+
+## 64)
+
+```math
+\begin{bmatrix} 6 & -37 \\ -4 & -47 \end{bmatrix} = \begin{bmatrix} 11 & -2 \\ 5 & -2 \end{bmatrix} - \begin{bmatrix} -2 & 3 \\ -3 & 3 \end{bmatrix} Y
+```
+
+```math
+\begin{bmatrix} -2 & 3 \\ -3 & 3 \end{bmatrix} Y = \begin{bmatrix} 11 & -2 \\ 5 & -2 \end{bmatrix} - \begin{bmatrix} 6 & -37 \\ -4 & -47 \end{bmatrix} = \begin{bmatrix} 5 & 35 \\ 9 & 45 \end{bmatrix}
+```
+
+```math
+\det(A) = (-2)(3) - (3)(-3) = 3
+```
+
+```math
+A^{-1} = \frac{1}{3} \begin{bmatrix} 3 & -3 \\ 3 & -2 \end{bmatrix}
+```
+
+```math
+Y = \frac{1}{3} \begin{bmatrix} 3 & -3 \\ 3 & -2 \end{bmatrix} \begin{bmatrix} 5 & 35 \\ 9 & 45 \end{bmatrix} = \frac{1}{3} \begin{bmatrix} -12 & -30 \\ -3 & 15 \end{bmatrix} = \begin{bmatrix} -4 & -10 \\ -1 & 5 \end{bmatrix}
+```
+
+**Comprobación:** -2(-4) + 3(-1) = 5 ✓ ; -2(-10) + 3(5) = 35 
+
+## 65)
+
+```math
+\begin{bmatrix} -23 & -5 \\ 31 & -5 \end{bmatrix} = \begin{bmatrix} -2 & 5 \\ 2 & -6 \end{bmatrix} C - \begin{bmatrix} -3 & -2 \\ 3 & 9 \end{bmatrix}
+```
+
+```math
+\begin{bmatrix} -2 & 5 \\ 2 & -6 \end{bmatrix} C = \begin{bmatrix} -26 & -7 \\ 34 & 4 \end{bmatrix}
+```
+
+```math
+\det(A) = (-2)(-6) - (5)(2) = 2
+```
+
+```math
+A^{-1} = \frac{1}{2} \begin{bmatrix} -6 & -5 \\ -2 & -2 \end{bmatrix}
+```
+
+```math
+C = \frac{1}{2} \begin{bmatrix} -6 & -5 \\ -2 & -2 \end{bmatrix} \begin{bmatrix} -26 & -7 \\ 34 & 4 \end{bmatrix} = \frac{1}{2} \begin{bmatrix} -14 & 22 \\ -16 & 6 \end{bmatrix} = \begin{bmatrix} -7 & 11 \\ -8 & 3 \end{bmatrix}
+```
+
+**Comprobación:** -2(-7) + 5(-8) = -26 ✓ ; 2(-7) - 6(-8) = 34 
+
+
+## 67)
+
+```math
+\begin{bmatrix} -25 \\ -9 \end{bmatrix} = \begin{bmatrix} -2 \\ 10 \end{bmatrix} + \begin{bmatrix} -4 & -11 \\ -2 & -7 \end{bmatrix} Y
+```
+
+```math
+\begin{bmatrix} -4 & -11 \\ -2 & -7 \end{bmatrix} Y = \begin{bmatrix} -23 \\ -19 \end{bmatrix}
+```
+
+```math
+\det(A) = (-4)(-7) - (-11)(-2) = 6
+```
+
+```math
+A^{-1} = \frac{1}{6} \begin{bmatrix} -7 & 11 \\ 2 & -4 \end{bmatrix}
+```
+```math
+Y = \frac{1}{6} \begin{bmatrix} -7 & 11 \\ 2 & -4 \end{bmatrix}
+```
+
+## 68)
+
+```math
+\begin{bmatrix} 0 \\ -4 \end{bmatrix} - \begin{bmatrix} 3 & 2 \\ 1 & 3 \end{bmatrix} X = \begin{bmatrix} 9 \\ 6 \end{bmatrix}
+```
+
+```math
+\begin{bmatrix} 3 & 2 \\ 1 & 3 \end{bmatrix} X = \begin{bmatrix} -9 \\ -10 \end{bmatrix}
+```
+
+```math
+\det(A) = (3)(3) - (2)(1) = 7
+```
+
+```math
+A^{-1} = \frac{1}{7} \begin{bmatrix} 3 & -2 \\ -1 & 3 \end{bmatrix}
+```
+```math
+X = \frac{1}{7} \begin{bmatrix} 3 & -2 \\ -1 & 3 \end{bmatrix} \begin{bmatrix} -9 \\ -10 \end{bmatrix} = \frac{1}{7} \begin{bmatrix} -7 \\ -21 \end{bmatrix} = \begin{bmatrix} -1 \\ -3 \end{bmatrix}
+```
+
+**Comprobación:** 3(-1) + 2(-3) = -9 ✓ ; 1(-1) + 3(-3) = -10 
